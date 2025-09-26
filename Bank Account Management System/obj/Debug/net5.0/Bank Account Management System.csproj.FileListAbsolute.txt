@@ -1,0 +1,15 @@
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\bin\Debug\net5.0\Bank Account Management System.exe
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\bin\Debug\net5.0\Bank Account Management System.deps.json
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\bin\Debug\net5.0\Bank Account Management System.runtimeconfig.json
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\bin\Debug\net5.0\Bank Account Management System.runtimeconfig.dev.json
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\bin\Debug\net5.0\Bank Account Management System.dll
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\bin\Debug\net5.0\Bank Account Management System.pdb
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.GeneratedMSBuildEditorConfig.editorconfig
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.AssemblyInfoInputs.cache
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.AssemblyInfo.cs
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.csproj.CoreCompileInputs.cache
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.dll
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\refint\Bank Account Management System.dll
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.pdb
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\Bank Account Management System.genruntimeconfig.cache
+D:\_MiddleWare Backend Diploma\MyWork\Fianl Project on OOP\Bank Account Management System\obj\Debug\net5.0\ref\Bank Account Management System.dll
